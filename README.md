@@ -1,15 +1,15 @@
-# Instruções e comandos de execução dos programas serial e paralelo no Cluster do CCAD/CEFET-MG
+# Instruções e comandos de execução dos programas serial e paralelo no Cluster do CCAD/UFCI-MG
 
-Documentação de apoio ao Projeto Final de Curso (PFC) em Engenharia Elétrica do **CEFET-MG**, intitulado *"Modelagem computacional de dispositivos eletromagnéticos utilizando processamento de alto desempenho"* (Autor: Rennan William Andrade Santos | Orientador: Prof. Dr. Eduardo Henrique da Rocha Coppoli).
+Documentação de apoio ao Projeto Final de Curso (PFC) em Engenharia Elétrica da **UFCI-MG**, intitulado *"Modelagem computacional de dispositivos eletromagnéticos utilizando processamento de alto desempenho"* (Autor: Rennan William Andrade Santos | Orientador: Prof. Dr. Eduardo Henrique da Rocha Coppoli).
 
-Este guia apresenta o fluxo completo de transferência de arquivos, compilação, submissão via SLURM e resgate de resultados para simulações de um atuador eletromagnético sob movimento, empregando o método sem malha **LRPIM** (*Local Radial Point Interpolation Method*) nas versões sequencial em CPU (**Fortran 95**) e paralela em GPU (**CUDA Fortran**), executadas no cluster do **Centro de Computação de Alto Desempenho do CEFET-MG (CCAD/CEFET-MG)**.
+Este guia apresenta o fluxo completo de transferência de arquivos, compilação, submissão via SLURM e resgate de resultados para simulações de um atuador eletromagnético sob movimento, empregando o método sem malha **LRPIM** (*Local Radial Point Interpolation Method*) nas versões sequencial em CPU (**Fortran 95**) e paralela em GPU (**CUDA Fortran**), executadas no cluster do **Centro de Computação de Alto Desempenho da UFCI-MG (CCAD/UFCI-MG)**.
 
 ---
 
 ## 1. Pré-requisitos de Acesso
 
 1. **Conta de acesso ativa no CCAD** (solicite via chamado na Central de Serviços de TI: https://cs.sgi.cefetmg.br/);
-2. **VPN do CEFET-MG ativa** (aplicativo FortiClient VPN, disponível em https://fortinet.com/support/product-downloads/);
+2. **VPN da UFCI-MG ativa** (aplicativo FortiClient VPN, disponível em https://fortinet.com/support/product-downloads/);
 3. **Cliente SSH instalado** (nativo no Linux/macOS; no Windows, use o Terminal, PowerShell ou PuTTY).
 
 ---
@@ -219,4 +219,4 @@ scp <SEU_CPF>@login.ccad.cefetmg.br:~/atuador/serial/*.bin .
 
 ## Agradecimentos
 
-*O autor agradece ao Centro de Computação de Alto Desempenho do CEFET-MG (CCAD/CEFET-MG) pelos recursos computacionais disponibilizados para a realização deste Projeto Final de Curso.*
+*O autor agradece ao CCAD/UFCI-MG pelos recursos computacionais disponibilizados para a realização deste Projeto Final de Curso.*
